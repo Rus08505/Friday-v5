@@ -1,0 +1,1 @@
+// Friday offline placeholder

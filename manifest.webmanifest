@@ -1,0 +1,15 @@
+{
+  "name": "Friday",
+  "short_name": "Friday",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3e9dc",
+  "theme_color": "#f3e9dc",
+  "icons": [
+    {
+      "src": "icons/logo-friday.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
